@@ -1,0 +1,40 @@
+{
+  "name": "api2",
+  "version": "1.0.0",
+  "description": "API de tarefas construída com stack moderna: typescript, express, prisma",
+  "main": "dist/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint src --ext .ts",
+    "lint:fix": "eslint src --ext .ts --fix",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+  "src/**/*.ts": ["eslint --fix", "prettier --write"]
+  },
+  "keywords": [
+    "api",
+    "typescript",
+    "express",
+    "prisma"
+  ],
+  "author": "jonathan",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "@typescript-eslint/eslint-plugin": "^8.65.0",
+    "@typescript-eslint/parser": "^8.65.0",
+    "eslint": "^10.8.0",
+    "eslint-config-prettier": "^10.1.8",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.3.0",
+    "prettier": "^3.9.6",
+    "tsx": "^4.23.1",
+    "typescript": "^5.7.3"
+  }
+}
