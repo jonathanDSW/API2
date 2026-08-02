@@ -1,14 +1,15 @@
 {
   "compilerOptions": {
-    "target": "ES2022",              // versão do JS que o código compilado vai usar
-    "module": "NodeNext",            // sistema de módulos — combina com "type": "module" do package.json
-    "moduleResolution": "NodeNext",  // como o TS encontra os arquivos importados
-    "outDir": "./dist",              // pasta de saída do código compilado
-    "rootDir": "./src",              // pasta de origem do código-fonte TS
-    "strict": true,                  // ativa TODAS as checagens rígidas de tipo (recomendado sempre)
-    "esModuleInterop": true,         // permite import de pacotes CommonJS antigos sem erro
-    "skipLibCheck": true,            // não checa tipos dentro de node_modules (mais rápido)
-    "forceConsistentCasingInFileNames": true // evita bug de import com maiúscula/minúscula errada entre SO diferentes
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "typeRoots": ["./node_modules/@types", "./src/types"]
   },
   "include": ["src/**/*"],
   "exclude": ["node_modules", "dist"]
